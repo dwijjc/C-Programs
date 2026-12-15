@@ -1,0 +1,5 @@
+/*
+!/Cprograms/
+!/.gitignore
+/Cprograms/*
+!/Cprograms/[0-9]*_*.c
