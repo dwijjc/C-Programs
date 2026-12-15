@@ -1,8 +1,10 @@
 #include <stdio.h>
 int main()
 {int num[]={13,4,34,45,76,85,26,64,90,99,67,32};
-int i, j;
+int i, sorttype, j;
 int size=sizeof(num)/sizeof(num[0]);
+switch(sorttype)
+{ case 1:
 for(j=size-1;j>=0;j--)
 {
 for(i=0;i<j;i++)
@@ -10,6 +12,10 @@ for(i=0;i<j;i++)
 {int temp=num[i];
 num[i]=num[i+1];
 num[i+1]=temp;
+}
+case 2:
+for(j=0;j<size;j++)
+{for(i=0;i<)}
 }
 }
 }
