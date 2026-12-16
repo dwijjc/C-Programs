@@ -1,11 +1,14 @@
 #include <stdio.h>
+#include <string.h>
 #include <stdlib.h>
 #include <time.h>
 int main()
 {
 int i, j, k, v=0, c=0, n=0, s=0;
-char string[]="A1\"#nd234\\58er.*/';OU40SteI9";
-int size=sizeof(string)/sizeof(string[0])-1;
+char string[100];
+printf("Enter word:");
+scanf("%s", string);
+int size=strlen(string);
 for(i=0;i<size;i++)
 { char ch=string[i];
     if(ch>='0'&&ch<='9')
