@@ -18,5 +18,4 @@ else
 }
 printf("%d", *(p+i));
 return 0;
-
 }
